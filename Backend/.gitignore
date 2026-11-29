@@ -4,3 +4,25 @@ __pycache__/
 *.pyc
 fashion.db
 fashion_backup.db
+**/.env
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/*.db
+**/venv/
+**/.venv/
+
+
+# Frontend files
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment files
+**/.env
+
+# Database files
+**/*.db
+**/*.sqlite
+**/*.sqlite3

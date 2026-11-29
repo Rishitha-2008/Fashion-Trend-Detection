@@ -3,6 +3,7 @@ from flask import Flask, jsonify, request
 from database import get_connection, create_tables
 from flask_cors import CORS
 import pandas as pd
+import os
 from dotenv import load_dotenv
 from google import genai
 

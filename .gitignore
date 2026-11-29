@@ -227,3 +227,6 @@ __marimo__/
 *.sqlite
 *.sqlite3
 .vscode/
+# Frontend files
+fashion/node_modules/
+fashion/dist/
